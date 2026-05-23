@@ -1,0 +1,12 @@
+{
+  "userSettings": {
+    "globalPermissionGrants": {
+      "allow": [
+        "command(powershell)",
+        "command(Copy-Item)",
+        "command(explorer.exe)"
+      ]
+    },
+    "themeMode": "THEME_MODE_INHERIT"
+  }
+}

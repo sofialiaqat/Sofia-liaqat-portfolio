@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofia Liaqat | Computer Science, Data Science & GenAI Portfolio</title>
+    <meta name="description" content="Professional portfolio of Sofia Liaqat, a BS Computer Science graduate specializing in Data Science, Machine Learning, Generative AI, and Office Administration.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;550;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Canvas Decor -->
+    <div class="glow-bg">
+        <div class="glow-circle gc1"></div>
+        <div class="glow-circle gc2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Sofia<span class="logo-accent">.L /&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-sparkles"></i> Available for Opportunities</span>
+                <h1 class="hero-title">
+                    Hi, I am <span class="text-gradient">Sofia Liaqat</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I'm a <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="hero-description">
+                    A detail-oriented BS Computer Science graduate with expertise in Data Science, Machine Learning, and Generative AI, combined with 3 years of hands-on practice in office administration and digital content creation.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-laptop-code"></i> View My Work</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-avatar-wrapper">
+                    <img src="sofia_avatar.png" alt="Sofia Liaqat Tech Specialist" class="hero-avatar">
+                </div>
+                <!-- Premium Tech SVG Illustration representing AI, Data and code (absolute background) -->
+                <div class="svg-container">
+                    <svg viewBox="0 0 500 500" class="hero-svg">
+                        <defs>
+                            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:var(--primary);stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:var(--accent);stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="grad2" x1="0%" y1="100%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:var(--secondary);stop-opacity:0.8" />
+                                <stop offset="100%" style="stop-color:var(--accent-glow);stop-opacity:0.8" />
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="15" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Grid Lines -->
+                        <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+                            <line x1="50" y1="0" x2="50" y2="500" />
+                            <line x1="150" y1="0" x2="150" y2="500" />
+                            <line x1="250" y1="0" x2="250" y2="500" />
+                            <line x1="350" y1="0" x2="350" y2="500" />
+                            <line x1="450" y1="0" x2="450" y2="500" />
+                        </g>
+                        <!-- Concentric Circles representing Neural Networks -->
+                        <circle cx="250" cy="250" r="180" fill="none" stroke="url(#grad2)" stroke-width="1.5" stroke-dasharray="10 15" class="rot-anticlockwise"/>
+                        <circle cx="250" cy="250" r="140" fill="none" stroke="url(#grad1)" stroke-width="2" class="rot-clockwise"/>
+                        <circle cx="250" cy="250" r="100" fill="none" stroke="url(#grad2)" stroke-width="1" stroke-dasharray="5 5"/>
+                        <!-- Connected Nodes (Graph / Neural Network) -->
+                        <g id="connections" stroke="var(--primary)" stroke-width="1.5" opacity="0.6">
+                            <line x1="150" y1="200" x2="250" y2="150" />
+                            <line x1="250" y1="150" x2="350" y2="200" />
+                            <line x1="350" y1="200" x2="350" y2="300" />
+                            <line x1="350" y1="300" x2="250" y2="350" />
+                            <line x1="250" y1="350" x2="150" y2="300" />
+                            <line x1="150" y1="300" x2="150" y2="200" />
+                            <line x1="150" y1="200" x2="250" y2="250" />
+                            <line x1="250" y1="150" x2="250" y2="250" />
+                            <line x1="350" y1="200" x2="250" y2="250" />
+                            <line x1="350" y1="300" x2="250" y2="250" />
+                            <line x1="250" y1="350" x2="250" y2="250" />
+                            <line x1="150" y1="300" x2="250" y2="250" />
+                        </g>
+                        <!-- Floating Data Blocks / ML representations -->
+                        <rect x="70" y="80" width="80" height="40" rx="8" fill="rgba(255,255,255,0.03)" stroke="var(--border)" stroke-width="1" class="float-item-1"/>
+                        <text x="110" y="105" fill="var(--accent)" font-family="Outfit" font-size="12" text-anchor="middle" font-weight="600" class="float-item-1">PYTHON</text>
+
+                        <rect x="340" y="70" width="90" height="40" rx="8" fill="rgba(255,255,255,0.03)" stroke="var(--border)" stroke-width="1" class="float-item-2"/>
+                        <text x="385" y="95" fill="var(--primary)" font-family="Outfit" font-size="12" text-anchor="middle" font-weight="600" class="float-item-2">DATA SCI</text>
+
+                        <rect x="350" y="380" width="90" height="40" rx="8" fill="rgba(255,255,255,0.03)" stroke="var(--border)" stroke-width="1" class="float-item-3"/>
+                        <text x="395" y="405" fill="var(--secondary)" font-family="Outfit" font-size="12" text-anchor="middle" font-weight="600" class="float-item-3">GEN AI</text>
+
+                        <rect x="60" y="380" width="100" height="40" rx="8" fill="rgba(255,255,255,0.03)" stroke="var(--border)" stroke-width="1" class="float-item-4"/>
+                        <text x="110" y="405" fill="var(--accent)" font-family="Outfit" font-size="12" text-anchor="middle" font-weight="600" class="float-item-4">OFFICE PRO</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me & Education Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Biography</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-info card">
+                    <h3>Who is Sofia Liaqat?</h3>
+                    <p class="about-text">
+                        I am an energetic and results-driven Computer Science graduate based in Multan, Pakistan. Over the course of my academic journey, I discovered a profound passion for extracting patterns from data and modeling intelligent solutions using Machine Learning and Generative AI tools.
+                    </p>
+                    <p class="about-text">
+                        Alongside my technical skillset, I have developed significant practical expertise in administrative, office coordination, and document-composing operations. Having worked for over 3 years in administrative support roles, I am exceptionally efficient in records management, data processing, and document formatting in both English and Urdu.
+                    </p>
+                    <p class="about-text">
+                        I thrive in cross-functional environments where code meets creativity, allowing me to build robust systems, craft digital content, design user interfaces, and optimize operational workflows.
+                    </p>
+                    <div class="personal-details">
+                        <div class="detail-item"><span class="label">Location:</span> <span class="val">Multan, Pakistan</span></div>
+                        <div class="detail-item"><span class="label">Freelance:</span> <span class="val">Available</span></div>
+                        <div class="detail-item"><span class="label">Languages:</span> <span class="val">Urdu (Full), English (Professional)</span></div>
+                    </div>
+                </div>
+
+                <div class="about-education card">
+                    <h3>Education Journey</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2020 - 2024</div>
+                            <h4 class="timeline-title">BS Computer Science</h4>
+                            <p class="timeline-org">The Physio College of Rehabilitation Sciences, Multan</p>
+                            <p class="timeline-desc">Acquired strong foundations in Software Engineering, Database Systems, Artificial Intelligence, and advanced predictive analytics. Developed deep learning classifiers for Capstone research.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2018 - 2020</div>
+                            <h4 class="timeline-title">Intermediate ICS (Computer Science)</h4>
+                            <p class="timeline-org">Al-Rehman College, Qasba Maral, Multan</p>
+                            <p class="timeline-desc">Focused on primary computing architectures, programming paradigms, and database principles.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2016 - 2017</div>
+                            <h4 class="timeline-title">Matriculation (Science Group)</h4>
+                            <p class="timeline-org">Government Girls High School, Shujabad</p>
+                            <p class="timeline-desc">Secured strong physics, mathematics, and computer fundamentals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Professional History</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="experience-grid">
+                <!-- Experience Card 1 -->
+                <div class="experience-card card">
+                    <div class="exp-header">
+                        <div class="exp-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="exp-meta">
+                            <span class="exp-duration">Jan 2025 – Present</span>
+                            <h3 class="exp-role">Office Assistant / Computer Operator</h3>
+                            <h4 class="exp-company">Pak Peace International School, Multan</h4>
+                        </div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Managed student records, academic registrations, and comprehensive documentation systems.</li>
+                        <li>Created fee vouchers, maintained transaction logs, and engineered monthly financial spreadsheets.</li>
+                        <li>Performed professional English and Urdu computer composing for examinations, policy worksheets, and official correspondence.</li>
+                        <li>Utilized MS Word and Excel for executive reporting, file management, and department coordination.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Card 2 -->
+                <div class="experience-card card">
+                    <div class="exp-header">
+                        <div class="exp-icon"><i class="fas fa-globe"></i></div>
+                        <div class="exp-meta">
+                            <span class="exp-duration">Nov 2024 – Present</span>
+                            <h3 class="exp-role">Cross-Functional Admin & SEO Writer</h3>
+                            <h4 class="exp-company">DIGISTARTUPGROUP (Online / Remote)</h4>
+                        </div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Authored technical, educational website blogs and articles with SEO keyword optimizations.</li>
+                        <li>Coordinated administrative data entry tasks, organizing product/client details in central databases.</li>
+                        <li>Designed social media micro-copies and visuals leveraging Canva to optimize engagement metrics.</li>
+                        <li>Assisted cross-functional team workflows, streamlining record management and digital communications.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Proficiency</span>
+                <h2 class="section-title">My Skills Dashboard</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-tabs">
+                <button class="tab-btn active" data-tab="tech">Technical & Data Science</button>
+                <button class="tab-btn" data-tab="ai">Generative AI & Creative</button>
+                <button class="tab-btn" data-tab="office">Office & Administration</button>
+            </div>
+
+            <div class="skills-container">
+                <!-- Tech Skills -->
+                <div class="skills-content active" id="tech">
+                    <div class="skills-grid">
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fab fa-python skill-logo text-accent"></i> Python Programming</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">Pandas, NumPy, Scikit-Learn, data wrangling and script automation.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-brain skill-logo text-primary"></i> Machine Learning</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Supervised classification, regression, model hyperparameter tuning, neural networks.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-chart-pie skill-logo text-secondary"></i> Data Visualization</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            <p class="skill-desc">Crafting charts with Matplotlib, Seaborn, plotting business insights.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-database skill-logo text-accent"></i> SQL Databases</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            <p class="skill-desc">Writing database queries, table modeling, and schema normalization.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & Creative Skills -->
+                <div class="skills-content" id="ai">
+                    <div class="skills-grid">
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-magic skill-logo text-primary"></i> Generative AI & Prompts</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                            <p class="skill-desc">Prompt engineering, LLMs optimization, AI integration workflows, ChatGPT and Claude scripting.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-palette skill-logo text-secondary"></i> Graphic Design & Canva</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">Creating brand collateral, flyers, educational guides, and social media aesthetic posts.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-window-restore skill-logo text-accent"></i> Website UI/UX Design</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Wireframing, planning layout aesthetics, user journey flowcharts, color harmonies.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-pen-fancy skill-logo text-primary"></i> Resume & Content Writing</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            <p class="skill-desc">Composing cover letters, technical research blogs, resume polishing, academic writing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Office Skills -->
+                <div class="skills-content" id="office">
+                    <div class="skills-grid">
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-keyboard skill-logo text-secondary"></i> English/Urdu Composing</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            <p class="skill-desc">High-speed bilingual text formatting, InPage Urdu drafting, administrative document designs.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-file-invoice-dollar skill-logo text-accent"></i> Voucher & Record Keeping</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">School fee structure ledgers, database ledger alignment, organizing financial inputs.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-file-excel skill-logo text-primary"></i> Advanced MS Excel Mastery</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            <p class="skill-desc">Mastery of VLOOKUPs, HLOOKUPs, nested IF formulas, pivot tables, data cleaning ledgers, school fee voucher records automation, monthly financial tracking spreadsheets, and dynamic graphical reports.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-file-word skill-logo text-accent"></i> MS Word & Document Design</span>
+                                <span class="skill-percent">94%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 94%"></div></div>
+                            <p class="skill-desc">Expert formatting of complex reports, official parent letters, school schedules, academic question papers (dual English-Urdu), professional indexing, cover letters, and layout optimization.</p>
+                        </div>
+                        <div class="skill-card card">
+                            <div class="skill-title">
+                                <span><i class="fas fa-users-cog skill-logo text-secondary"></i> Office Coordination</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            <p class="skill-desc">Managing inventories, schedule sheets, official administrative filing, and student-parent communications efficiently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Simulator Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio Highlights</span>
+                <h2 class="section-title">Projects Showcase</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Featured Capstone Project -->
+            <div class="featured-project card">
+                <div class="proj-badge">Capstone Research Project</div>
+                <h3 class="proj-title">Advanced Diabetes Prediction in Pregnant Women Using Machine Learning & Deep Learning</h3>
+                <p class="proj-desc">
+                    My major thesis research (2020-2024). Designed and deployed comparative machine learning architectures (logistic classifiers, support vector classifiers, decision forests, and deep artificial neural networks) to predict gestational diabetes risks in pregnant patients, evaluating health datasets to yield key early diagnosis insights.
+                </p>
+
+                <!-- Interactive ML Simulator Widget -->
+                <div class="simulator-wrapper">
+                    <div class="simulator-header">
+                        <h4><i class="fas fa-flask"></i> Interactive ML Predictor Simulator</h4>
+                        <p>Simulate my predictive classifier algorithm directly below! Adjust health metrics and test the dynamic prediction outputs.</p>
+                    </div>
+                    <div class="simulator-grid">
+                        <div class="simulator-controls">
+                            <!-- Input Range sliders -->
+                            <div class="control-group">
+                                <label for="sim-glucose">Glucose Level (mg/dL): <span id="val-glucose">110</span></label>
+                                <input type="range" id="sim-glucose" min="70" max="200" value="110" step="1">
+                            </div>
+                            <div class="control-group">
+                                <label for="sim-bmi">BMI (Body Mass Index): <span id="val-bmi">25.0</span></label>
+                                <input type="range" id="sim-bmi" min="15.0" max="45.0" value="25.0" step="0.1">
+                            </div>
+                            <div class="control-group">
+                                <label for="sim-insulin">Insulin Level (μU/mL): <span id="val-insulin">80</span></label>
+                                <input type="range" id="sim-insulin" min="15" max="300" value="80" step="1">
+                            </div>
+                            <div class="control-group">
+                                <label for="sim-age">Age (Years): <span id="val-age">28</span></label>
+                                <input type="range" id="sim-age" min="18" max="50" value="28" step="1">
+                            </div>
+                            <div class="control-group">
+                                <label for="sim-pregnancies">Pregnancies (Count): <span id="val-pregnancies">1</span></label>
+                                <input type="range" id="sim-pregnancies" min="0" max="15" value="1" step="1">
+                            </div>
+                            <button class="btn btn-primary btn-block" id="predict-btn"><i class="fas fa-calculator"></i> Run Prediction Classifier</button>
+                        </div>
+
+                        <div class="simulator-result">
+                            <!-- Visual gauge outputs -->
+                            <div class="result-gauge-box">
+                                <svg class="progress-ring" width="160" height="160">
+                                    <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.06)" stroke-width="12" fill="transparent" r="65" cx="80" cy="80"/>
+                                    <circle class="progress-ring__circle" id="risk-gauge" stroke="var(--primary)" stroke-width="12" fill="transparent" r="65" cx="80" cy="80"/>
+                                </svg>
+                                <div class="gauge-overlay">
+                                    <span id="risk-percentage" class="percentage-text">18%</span>
+                                    <span class="percentage-label">Risk Index</span>
+                                </div>
+                            </div>
+                            <div class="result-card">
+                                <div class="risk-badge risk-low" id="risk-badge">LOW RISK</div>
+                                <p class="result-summary" id="result-summary">Health metrics reflect a robust metabolic state. Standard prenatal guidelines are recommended.</p>
+                                <div class="result-details" id="result-details">
+                                    <div class="detail-row"><span>Classifier Output:</span> <strong>Healthy</strong></div>
+                                    <div class="detail-row"><span>Model Confidence:</span> <strong id="risk-confidence">94.2%</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other competencies grids -->
+            <div class="other-competencies">
+                <h3 class="sub-section-title">Other Professional Works</h3>
+                <div class="competencies-grid">
+                    <div class="comp-card card">
+                        <div class="comp-icon"><i class="fas fa-file-signature"></i></div>
+                        <h4>Urdu & English Composing Suite</h4>
+                        <p>Fully formatted administrative drafts, bi-lingual school layouts, and professional report archives structured with clean layouts.</p>
+                    </div>
+                    <div class="comp-card card">
+                        <div class="comp-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h4>AI Prompt Playground Templates</h4>
+                        <p>A library of optimized prompt pipelines for automated academic writing, blogging, layout design, and record script generation.</p>
+                    </div>
+                    <div class="comp-card card">
+                        <div class="comp-icon"><i class="fas fa-table"></i></div>
+                        <h4>MS Excel Automated Vouchers</h4>
+                        <p>Auto-generating spreadsheet databases with automated record validation, billing calculators, and interactive summaries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card card">
+                    <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <span class="cert-date">Completed Oct 2023</span>
+                    <h3 class="cert-title">Data Science Certification</h3>
+                    <p class="cert-org">Great Learning Academy</p>
+                    <p class="cert-desc">Covered data cleaning, visualizations, basic statistical distributions, and practical Python implementations for exploratory analysis.</p>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card card">
+                    <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+                    <span class="cert-date">Completed Feb 2026</span>
+                    <h3 class="cert-title">Generative AI Mastermind Program</h3>
+                    <p class="cert-org">Outskill Academy</p>
+                    <p class="cert-desc">Advanced curriculum spanning professional prompt architectures, zero-shot and few-shot formatting, agent structures, and real-world API applications.</p>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card card">
+                    <div class="cert-icon"><i class="fas fa-cut"></i></div>
+                    <span class="cert-date">Completed Feb 2017</span>
+                    <h3 class="cert-title">Beautician Professional Certification</h3>
+                    <p class="cert-org">Punjab Government Vocational Training Council</p>
+                    <p class="cert-desc">Learned business operations, customer satisfaction, aesthetic curation, and team management practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Information</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-block card">
+                    <h3>Contact Details</h3>
+                    <p>Have a question or looking to work together? Connect directly through the options below:</p>
+                    
+                    <div class="info-list">
+                        <a href="tel:03166778215" class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Phone Number</span>
+                                <span class="info-val">0316-6778215</span>
+                            </div>
+                        </a>
+                        <a href="mailto:sofialiaqat215@gmail.com" class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Email Address</span>
+                                <span class="info-val">sofialiaqat215@gmail.com</span>
+                            </div>
+                        </a>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Address</span>
+                                <span class="info-val">Ayazabad Qasba Maral, Multan, Pakistan</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-wrapper">
+                        <h4>Find Me Online</h4>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/sofialiaqat" target="_blank" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Sofialiaqat" target="_blank" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- PDF Resume Download -->
+                    <button class="btn btn-secondary btn-block margin-top-2" id="download-resume-btn">
+                        <i class="fas fa-file-pdf"></i> Download & Print Resume
+                    </button>
+                </div>
+
+                <div class="contact-form-block card">
+                    <h3>Send A Message</h3>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" placeholder="Project Inquiry / Job Opening" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Secure Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sofia Liaqat. All rights reserved. Crafted with professional care.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive AI Assistant Floating Chat Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <button class="chat-bubble-btn" id="chat-bubble-btn" aria-label="Open AI Assistant">
+            <i class="fas fa-robot"></i>
+            <span class="chat-badge-dot"></span>
+        </button>
+
+        <div class="chat-window card" id="chat-window">
+            <div class="chat-header">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-title-info">
+                    <h4>Sofia's AI Assistant</h4>
+                    <span>Online & Ready</span>
+                </div>
+                <button class="chat-close-btn" id="chat-close-btn"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="chat-body" id="chat-body">
+                <!-- Welcome messages -->
+                <div class="chat-message bot-msg">
+                    <p>Assalam-o-Alaikum! I'm Sofia's interactive AI assistant. 🌟 How can I help you explore Sofia's qualifications and services today?</p>
+                </div>
+                <div class="chat-message bot-msg">
+                    <p>You can type a message below, or click one of these popular questions:</p>
+                </div>
+            </div>
+
+            <!-- Quick click questions -->
+            <div class="chat-quick-replies" id="chat-quick-replies">
+                <button class="quick-reply-btn" data-query="what are your top skills?">What are your top skills?</button>
+                <button class="quick-reply-btn" data-query="tell me about your diabetes prediction project">Tell me about your Major Project</button>
+                <button class="quick-reply-btn" data-query="what is your administrative experience?">What is your Admin experience?</button>
+                <button class="quick-reply-btn" data-query="are you available for job opportunities?">Are you available for jobs?</button>
+                <button class="quick-reply-btn" data-query="how do I contact you?">How can I contact you?</button>
+            </div>
+
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Type a question...">
+                <button id="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dynamic Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
